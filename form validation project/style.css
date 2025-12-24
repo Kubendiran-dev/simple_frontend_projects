@@ -1,0 +1,63 @@
+body {
+    background-attachment: fixed;
+    background: #c9248f;
+    background: linear-gradient(90deg, rgba(201, 36, 143, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    margin: 0px;
+    font-family: 'poppins', sans-serif;
+}
+
+#form {
+    width: 400px;
+    margin: 20vh auto 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: purple;
+
+}
+
+button {
+    background-color:purple;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 20px 0px;
+    cursor: pointer;
+    font-size: 20px;
+    width: 100%;
+}
+
+.input-group{
+    display:flex;
+   flex-direction: column;
+   margin-bottom: 15px;
+}
+
+.input-group input{
+border-radius: 5px;
+font-size: 20px;
+padding: 5px;
+margin-top: 5px;
+border: 1px solid rgba(0, 212, 255, 1);
+}
+
+.input-group input:focus{
+ outline: none;
+}
+
+.input-group .error{
+    color: red;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.input-group.success input{
+    border-color: rgb(77, 146, 77);
+}
+
+.input-group.error input{
+    border-color: red
+}
