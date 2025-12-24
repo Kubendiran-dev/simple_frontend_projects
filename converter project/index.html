@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>celsius to fahrenheit</title>
+</head>
+
+<body>
+    <div id="wrapper">
+        <h2>celsius to fahrenheit</h2>
+        <div class="inputdiv">
+            <input type="text" id="input" placeholder="fahrenheit value">
+        </div>
+        <div>
+            <button type="submit" onclick="convert()">Convert to fahrenheit </button>
+        </div>
+        <div id="result">
+
+        </div>
+    </div>
+    <script>
+        function convert() {
+            const celsius = Number(document.getElementById("input").value)
+            const fahrenheit = (celsius * 9 / 5) + 32;
+            const result = document.getElementById("result");
+            result.innerHTML = fahrenheit.toFixed(2) + " °C";
+        }
+
+    </script>
+</body>
+
+</html>

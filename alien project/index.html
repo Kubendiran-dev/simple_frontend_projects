@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Project 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h1>Alien Project</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Exploring the Unknown</h1>
+            <p>Join our Alien Project 2025 and discover the mysteries of the cosmos!</p>
+            <button onclick="scrollToSection('about')">Learn More</button>
+        </div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about">
+        <h2>About Us</h2>
+        <div class="team-container">
+            <div class="team-card">
+                <img src="pt.png" alt="Dr. Alien">
+                <h3>Dr.Strange</h3>
+                <p>Lead Researcher</p>
+            </div>
+
+            <div class="team-card">
+                <img src="hulk.png" alt="Member">
+                <h3>Dr.Hulk</h3>
+                <p>Data Analyst</p>
+            </div>
+            <div class="team-card">
+                <img src="bw.png" alt="Member">
+                <h3>Black Widow</h3>
+                <p>Engineer</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT DETAILS -->
+    <section id="project">
+        <h2>Project Details</h2>
+        <div class="tabs">
+            <div class="tab active" data-tab="1">Planet Research</div>
+            <div class="tab" data-tab="2">Alien Species</div>
+            <div class="tab" data-tab="3">Technology</div>
+        </div>
+        <div class="tab-content active" id="tab-1">
+            <p>Exploring planets and studying their atmosphere, gravity, and habitability.</p>
+        </div>
+        <div class="tab-content" id="tab-2">
+            <p>Cataloging alien species, behavior, and interstellar communication.</p>
+        </div>
+        <div class="tab-content" id="tab-3">
+            <p>Using advanced tech like space drones, sensors, and AI for research.</p>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements">
+        <h2>Achievements</h2>
+        <div class="achievements-container">
+            <div class="achievement">First Planet Discovery</div>
+            <div class="achievement">Alien Communication Protocol</div>
+            <div class="achievement">Advanced Space Drone</div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Alien Project. All Rights Reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

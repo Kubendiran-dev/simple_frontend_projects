@@ -1,0 +1,144 @@
+
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  scroll-behavior: smooth;
+}
+a {text-decoration:none; color:inherit;}
+
+
+nav {
+  position: sticky;
+  top:0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+  z-index: 1000;
+  box-shadow: 0 0 10px #0ff;
+}
+nav h1 {color:#0ff; font-size: 24px;}
+nav ul {display:flex; list-style:none; gap:20px;}
+nav ul li a {
+  padding:5px 10px;
+  border-radius:5px;
+  transition: 0.3s;
+}
+nav ul li a:hover {
+  background: #0ff;
+  color: #000;
+  box-shadow: 0 0 10px #0ff;
+}
+
+
+.hero {
+  height: 100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background: url('https://images.unsplash.com/photo-1581090700227-2d8a529dc07e?fit=crop&w=1600&q=80') no-repeat center/cover;
+  position: relative;
+  color:#0ff;
+}
+.hero::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.6);
+}
+.hero-content {position: relative; z-index:1;}
+.hero h1 {font-size:3rem; margin-bottom:10px; text-shadow: 0 0 10px #0ff;}
+.hero p {font-size:1.2rem; margin-bottom:20px;}
+.hero button {
+  padding:10px 25px;
+  font-size:1rem;
+  border:none;
+  border-radius:5px;
+  background:#0ff;
+  color:#000;
+  cursor:pointer;
+  transition:0.3s;
+}
+.hero button:hover {background:#00f; color:#fff; box-shadow:0 0 15px #0ff;}
+
+
+section {padding:80px 50px;}
+h2 {
+  font-size:2rem;
+  margin-bottom:30px;
+  text-align:center;
+  color:#0ff;
+  text-shadow:0 0 5px #0ff;
+}
+
+
+.team-container {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.team-card {
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  width:200px;
+  text-align:center;
+  transition: 0.3s;
+  border: 1px solid #0ff;
+  transform: translateY(20px);
+  opacity: 0;
+}
+.team-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px #0ff;
+}
+.team-card img {width:100px; border-radius:50%; margin-bottom:10px; border:2px solid #0ff;}
+
+
+.tabs {display:flex; justify-content:center; gap:15px; margin-bottom:30px; flex-wrap:wrap;}
+.tab {
+  padding:10px 20px;
+  border:1px solid #0ff;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+.tab:hover, .tab.active {background:#0ff; color:#000; box-shadow:0 0 10px #0ff;}
+.tab-content {display:none; text-align:center; color:#fff; animation: fadeIn 0.5s;}
+.tab-content.active {display:block;}
+@keyframes fadeIn {from {opacity:0;} to {opacity:1;}}
+
+
+.achievements-container {display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+.achievement {
+  background: rgba(255,255,255,0.05);
+  padding:20px;
+  border-radius:15px;
+  width:200px;
+  text-align:center;
+  border: 1px solid #0ff;
+  transition:0.3s;
+  transform: translateY(20px);
+  opacity:0;
+}
+.achievement:hover {transform: translateY(-10px); box-shadow:0 0 20px #0ff;}
+
+
+
+.contact-form {max-width:500px; margin:0 auto; display:flex; flex-direction:column; gap:15px;}
+.contact-form input, .contact-form textarea {padding:10px; border-radius:5px; border:none; outline:none; font-size:1rem;}
+.contact-form button {
+  padding:10px;
+  border:none;
+  border-radius:5px;
+  background:#0ff;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+.contact-form button:hover {background:#00f; color:#fff; box-shadow:0 0 10px #0ff;}
+
+/* FOOTER */
+footer {text-align:center; padding:20px; background:#111; color:#0ff; border-top:1px solid #0ff;}
